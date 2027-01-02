@@ -1,1 +1,1 @@
-<h2>merge-sorted-array Notes</h2><hr>[ Time taken: 10m 4s ]
+<h2>merge-sorted-array Notes</h2><hr>[ Time taken: 10m 43s ]
